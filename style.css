@@ -1,0 +1,226 @@
+@import url("https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Heebo", sans-serif;
+}
+.container {
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+li a {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  text-align: right;
+  color: #000000;
+  list-style: none;
+  text-decoration: none;
+}
+.header {
+  display: flex;
+  justify-content: end;
+  height: 90px;
+  align-items: center;
+}
+nav {
+  display: flex;
+  gap: 33px;
+  justify-content: end;
+  list-style: none;
+  text-decoration: none;
+}
+
+.hero {
+  display: flex;
+  padding: 120px 120px 70px;
+  justify-content: space-between;
+  align-items: start;
+ 
+}
+.hero-text h1 {
+  font-weight: 700;
+  color: #21243d;
+  font-size: 44px;
+  line-height: 60px;
+  letter-spacing: 0px;
+}
+.hero-text p {
+  font-weight: 400;
+  color: #21243d;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  padding: 40px 0 47px;
+}
+.hero-text {
+  max-width: 497px;
+  width: 100%;
+}
+
+.hero-text button {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  padding: 17px 20px;
+  background-color: #FF6464;
+  border: none;
+  color: white;
+  border-radius: 2px;
+}
+.blog{
+  display: flex;
+  justify-content: space-between;
+  padding: 0 260px 0 260px;
+  align-items: center;
+}
+.bgcr{
+  background-color: #EDF7FA;
+  width: 1520px;
+  height: 350px;
+ 
+}
+.blog h6{
+font-weight: 400;
+font-size: 22px;
+line-height: 60px;
+letter-spacing: 0px;
+vertical-align: bottom;
+color: #21243D;
+padding: 0 20 px;
+}
+.blog h5{
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0px;
+text-align: right;
+color: #00A8CC;
+}
+.blog1{
+  background-color: #fff;
+ padding: 24px 33px ;
+  width: 418px;
+height: 260px;
+top: 664px;
+left: 148px;
+opacity: 1;
+border-radius: 4px;
+display: flex;
+justify-content: space-between;
+}
+.blog2 h1{
+font-weight: 700;
+font-size: 26px;
+line-height: 100%;
+letter-spacing: 0px;
+color: #21243D;
+
+}
+.blog2 h2{
+  color: #21243D;
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0px;
+padding: 34px 0 22px;
+}
+.blog2 p{
+ 
+  color: #21243D;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0px;
+
+}
+.blog4{
+  background-color: #fff;
+ padding: 24px 33px 24px 21px;
+  width: 418px;
+height: 260px;
+top: 664px;
+left: 148px;
+opacity: 1;
+border-radius: 4px;
+
+}
+.blog-obsh{
+  display: flex;
+  gap: 190px;
+  padding: 0 260px ;
+  
+}
+.foot{
+
+}
+.foot{
+   padding: 35px 0 0; 
+   gap: 20px;
+}
+.foot1{
+  padding: 0 120px;
+color: #21243D;
+font-weight: 400;
+font-size: 22px;
+line-height: 60px;
+letter-spacing: 0px;
+}
+.foot2 h1{
+  
+  color: #21243D;
+font-weight: 700;
+font-size: 30px;
+line-height: 100%;
+letter-spacing: 0px;
+
+}
+.foot2{
+  display: flex;
+  gap: 18px;
+  padding: 0 120px;
+}
+.foot2 h2{
+  padding: 24px 0 30px 106px;
+  color: #8695A4;
+font-weight: 400;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0px;
+
+}
+.foot2 p{
+  color: #21243D;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0px;
+padding: 10px 0 0 0;
+}
+.gap{
+  display: flex;
+  gap: 20px;
+  padding: 46px 0 46px;
+}
+.hol img{
+  padding: 160px 0 40px;
+
+}
+.hol h1{
+  color: #21243D;
+font-weight: 400;
+font-size: 22px;
+line-height: 100%;
+letter-spacing: 0px;
+text-align: center;
+padding: 0 0 54px;
+
+}
